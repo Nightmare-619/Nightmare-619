@@ -9,7 +9,7 @@ I design interfaces for creative tools and web apps, and connect AI models into 
 
 ## Projects
 
-### [Lazy Flow](https://github.com/Nightmare-619/lazy-flow)
+### Lazy Flow
 
 - Designed the web interface's visual identity, including the logo, app icons and loading animation
 - Created a violet and peach colour palette and applied it consistently across the light and dark themes
