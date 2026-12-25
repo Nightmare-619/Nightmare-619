@@ -11,11 +11,9 @@ I design interfaces for creative tools and web apps, and connect AI models into 
 
 ### [Lazy Flow](https://github.com/Nightmare-619/lazy-flow)
 
-Interface design for a self-hosted workflow automation platform for data, AI and infrastructure tasks. Built on [Kestra](https://github.com/kestra-io/kestra), an open-source platform.
-
-- Designed a new colour palette for the light and dark themes
-- Created the name, logo, app icons and loading animation
-- Kept existing workflows and plugins compatible, and documented local setup with Docker
+- Designed the web interface's visual identity, including the logo, app icons and loading animation
+- Created a violet and peach colour palette and applied it consistently across the light and dark themes
+- Wrote the local setup guide using Docker
 
 ### Lazy I's Studio Website
 
